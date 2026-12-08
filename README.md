@@ -2,7 +2,7 @@
  
 A proactive threat hunt in a home-built Splunk SIEM. The hunt searches about 1.9 million events from Splunk's public Boss of the SOC v3 (BOTS v3) dataset for stolen AWS credentials, then reconstructs how the key leaked and how the response unfolded.
  
-> Full write-up: [Threat Hunt Full Report (PDF)](Threat Hunt Full Report.pdf)
+> Full write-up: [Threat Hunt Full Report (PDF)](Threat%20Hunt%20Full%20Report.pdf)
  
 ## Objective
  
